@@ -1,5 +1,6 @@
 # What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions
 
+![ICLR 2027](https://img.shields.io/badge/ICLR-2027-2e7d32)
 [![Project page](https://img.shields.io/badge/Project-page-2563c9)](https://intuitive-robots.github.io/mpq)
 [![arXiv](https://img.shields.io/badge/arXiv-2611.32858-b31b1b)](https://arxiv.org/abs/2611.32858)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
@@ -8,6 +9,8 @@
 Maximilian Xiling Li, Nils Blank, Paul Mattes, Pankhuri Vanjani, Rudolf Lioutikov
 
 Intuitive Robots Lab, Karlsruhe Institute of Technology (KIT), and Robotics Institute Germany (RIG)
+
+**Accepted at ICLR 2027**
 
 ![MPQ executes a policy's predicted chunk as its nearest movement prototype, corrected toward the prediction within a bound given by the prototype's demonstrations](docs/teaser/execution.gif#gh-light-mode-only)
 ![MPQ executes a policy's predicted chunk as its nearest movement prototype, corrected toward the prediction within a bound given by the prototype's demonstrations](docs/teaser/execution-dark.gif#gh-dark-mode-only)
